@@ -36,7 +36,21 @@ Técnicas de Layout
         Onde vimos que o grid é uma soluçao facil para a criação de um layout rapido com areas
         bem defenidas o que pode nao ser o mais ideal para um site dinamico.
     
-Bootstrap (9,10,11)
+Bootstrap
 
+    Trabalhamos com o Bootstrap nas fichas: 9,10,11
 
-script(12,14)
+    Onde vimos que o Bootstrap é uma biblioteca que dispõe de um sistema de grelha para alinhar 
+    conteúdos que utiliza uma série de containers, rows e columns para o efeito. Refira-se que 
+    a estrutura interna desta grelha é flexbox.
+
+Javascript
+
+    Trabalhamos com o Javascript nas fichas: 12,14
+
+    Onde vimos que o Javascript é uma linguagem de programação interpretada. Originalmente 
+    implementada como parte dos browsers para que scripts pudessem ser executados do lado
+    do cliente e interagissem com o utilizador sem a necessidade deste script passar pelo 
+    servidor, controlando o navegador, realizando comunicação assíncrona e alterando o 
+    conteúdo do documento exibido. É, por isso, a principal linguagem para programação 
+    client-side em navegadores web.

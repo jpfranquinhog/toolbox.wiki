@@ -18,16 +18,16 @@ Técnicas de Layout
         Trabalhamos com o Float nas fichas: 1,4
 
         Onde vimos que os floats resolvem o problema de alinhamento dos espaços pois ocupando
-        dinamicamente os espaços deixados vazios. No entanto, se pretender evitar este colapsar 
-        de espaços nas secções seguintes tem de aplicar um “clear” entre elementos.
+        dinamicamente os espaços deixados vazios. No entanto, se pretender evitar este 
+        colapsar de espaços nas secções seguintes tem de aplicar um “clear” entre elementos.
     
     FlexBox
 
         Trabalhamos com o FlexBox nas fichas: 1,2,3,4,5,6,8,9,10,11
 
-        Onde vimos que o flexBox é uma solução robusta para Layouts pois calcula automaticamente 
-        o espaço disponível entre elementos, permite centrá-los horizontal/verticalmente e até 
-        permite alterar-lhes a ordem.
+        Onde vimos que o flexBox é uma solução robusta para Layouts pois calcula 
+        automaticamente o espaço disponível entre elementos, permite centrá-los 
+        horizontal/verticalmente e até permite alterar-lhes a ordem.
 
     Grid
 
@@ -40,7 +40,7 @@ Bootstrap
 
     Trabalhamos com o Bootstrap nas fichas: 9,10,11
 
-    Onde vimos que o Bootstrap é uma biblioteca que dispõe de um sistema de grelha para alinhar 
+    Onde vimos que o Bootstrap é uma biblioteca que dispõe de um sistema de grelha para alinhar
     conteúdos que utiliza uma série de containers, rows e columns para o efeito. Refira-se que 
     a estrutura interna desta grelha é flexbox.
 
